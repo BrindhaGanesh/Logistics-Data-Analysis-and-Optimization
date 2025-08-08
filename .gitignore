@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Allow only these files
+!SCMS_Delivery_History_Dataset.xlsx
+!FedEx Logistics Performance Analysis.ipynb
+
+# Allow the .gitignore file itself
+!.gitignore
+!README.md
